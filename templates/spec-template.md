@@ -21,6 +21,12 @@
   - Tested independently
   - Deployed independently
   - Demonstrated to users independently
+
+  Acceptance Scenarios are Gherkin executable specifications — follow the
+  behavior-driven-development skill: declarative business language (no UI or
+  technical details), one behavior per scenario, exactly one When per scenario.
+  These scenarios seed the mandatory BDD test tasks in tasks.md and become
+  tests/features/*.feature files during implementation.
 -->
 
 ### User Story 1 - [Brief Title] (Priority: P1)
